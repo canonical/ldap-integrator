@@ -30,7 +30,7 @@ def test_build_and_deploy(
     )
     integrator_model.deploy(
         CERTIFICATE_PROVIDER_APP,
-        channel="latest/stable",
+        channel="1/stable",
         trust=True,
     )
     integrator_model.integrate(GLAUTH_APP, CERTIFICATE_PROVIDER_APP)
