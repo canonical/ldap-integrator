@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/canonical/ldap-integrator/compare/v1.3.1...v1.3.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* update charm dependent libs ([55c3fca](https://github.com/canonical/ldap-integrator/commit/55c3fca8d9286ce6e2084621a638274aed16aec5))
+
 ## [1.3.1](https://github.com/canonical/ldap-integrator/compare/v1.3.0...v1.3.1) (2026-07-17)
 
 
